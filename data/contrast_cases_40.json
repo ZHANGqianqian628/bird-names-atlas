@@ -14,7 +14,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name foregrounds relative size ('medium'), whereas the Traditional name highlights the colours of the bill and crown.",
+    "caveat_en": "Do not treat 'medium' as a precise body-length class; the two names foreground different attributes."
   },
   {
     "case_number": 2,
@@ -31,7 +33,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name foregrounds an emerald-green sheen; the Traditional name uses an iridescent or rainbow-sheen expression. Both evoke lustrous plumage.",
+    "caveat_en": "These terms are not orthographic equivalents. Actual plumage colours require separate verification."
   },
   {
     "case_number": 3,
@@ -48,7 +52,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name abbreviates a place name, while the Traditional name spells out the Galápagos reference more explicitly. Both retain a fork-tailed storm-petrel description.",
+    "caveat_en": "Confirm what the abbreviated '加岛' refers to in the source; the equivalence of the geographic referents is provisional."
   },
   {
     "case_number": 4,
@@ -65,7 +71,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name uses a surname-style label ('坦氏'); the Traditional name foregrounds Sulawesi as a place name.",
+    "caveat_en": "The person behind the surname-style label has not been independently identified; do not infer naming history."
   },
   {
     "case_number": 5,
@@ -82,7 +90,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name highlights a red brow; the Traditional name instead highlights the Himalayas.",
+    "caveat_en": "This is a contrast in published naming focus, not evidence of a translator deleting a place name."
   },
   {
     "case_number": 6,
@@ -99,7 +109,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name highlights a black head; the Traditional name additionally includes a group-living cue and uses a different generic bird label.",
+    "caveat_en": "A social descriptor in a name does not establish the frequency of the bird's actual behaviour."
   },
   {
     "case_number": 7,
@@ -116,7 +128,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name foregrounds the broad region of the Americas; the Traditional name invokes redness and a stone or cliff-related image.",
+    "caveat_en": "Whether the 'stone' element historically corresponds to 'cliff' needs a lexical or naming-source check."
   },
   {
     "case_number": 8,
@@ -133,7 +147,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name highlights small size and vermilion colour; the Traditional name uses a Darwin-associated proper-name form.",
+    "caveat_en": "The wording resembles a person's name, but its actual naming origin has not been established here."
   },
   {
     "case_number": 9,
@@ -150,7 +166,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name describes a black neck; the Traditional name describes a black back. Their remaining generic bird labels largely correspond.",
+    "caveat_en": "Neck and back are different body parts; compare the forms with the English descriptor, 'Black-backed'."
   },
   {
     "case_number": 10,
@@ -167,7 +185,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name foregrounds a Malay-associated place label; the Traditional name foregrounds Java, a different geographic designation.",
+    "caveat_en": "Malay and Java are not synonymous; the names alone do not establish which label better reflects distribution."
   },
   {
     "case_number": 11,
@@ -184,7 +204,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name specifies a white vent or rump; the Traditional name describes that region as pale without specifying pure white.",
+    "caveat_en": "'Pale' does not itself specify a hue; this is a comparison of lexical wording only."
   },
   {
     "case_number": 12,
@@ -201,7 +223,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name highlights a brown crown; the Traditional name contains a 'melancholy' or sorrow-related term.",
+    "caveat_en": "The latter may be a conventional inherited name; do not infer its behaviour or vocalisation from the label."
   },
   {
     "case_number": 13,
@@ -218,7 +242,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name foregrounds large size and yellow eyes; the Traditional name uses a fox-coloured descriptor.",
+    "caveat_en": "Treat 'fox-coloured' as a colour term, not as a statement about fox-like behaviour."
   },
   {
     "case_number": 14,
@@ -235,7 +261,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name foregrounds the Philippines; the Traditional name instead highlights a reddish breast. Both retain a short-legged characteristic.",
+    "caveat_en": "A difference in naming focus does not establish that either version is inaccurate."
   },
   {
     "case_number": 15,
@@ -252,7 +280,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name highlights a red breast; the Traditional name foregrounds the Rwenzori place name and additionally mentions a crest.",
+    "caveat_en": "Verify the standard spelling of the Rwenzori place name; do not infer ecological distribution from the labels."
   },
   {
     "case_number": 16,
@@ -269,7 +299,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name uses an abbreviated surname-style descriptor; the Traditional main name foregrounds Príncipe, with a bracketed alternative name.",
+    "caveat_en": "Separate the primary Traditional name from bracketed aliases before comparing information units."
   },
   {
     "case_number": 17,
@@ -286,7 +318,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name uses a 'common' or ordinary label, whereas the Traditional main name introduces an eastern geographic descriptor and an East Asian alias.",
+    "caveat_en": "The bracketed East Asian name is an alias, not part of the primary name."
   },
   {
     "case_number": 18,
@@ -303,7 +337,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name describes a yellow breast; the Traditional name describes a yellow collar or neck band.",
+    "caveat_en": "Breast and collar are not script variants; the names need not be treated as errors."
   },
   {
     "case_number": 19,
@@ -320,7 +356,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name evokes eastern location, vocalisation and a crest; the Traditional name foregrounds noisy sound and uses a different generic bird label.",
+    "caveat_en": "Distinguish the generic label 'whipbird' from the sound-related descriptor."
   },
   {
     "case_number": 20,
@@ -337,7 +375,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name foregrounds a crest; the Traditional name retains that cue and additionally mentions a wattle.",
+    "caveat_en": "Added lexical detail is not evidence, by itself, of an explicitation strategy by a translator."
   },
   {
     "case_number": 21,
@@ -354,7 +394,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name denotes red; the Traditional name narrows that colour to deep crimson.",
+    "caveat_en": "The narrower colour word does not itself imply a taxonomic distinction."
   },
   {
     "case_number": 22,
@@ -371,7 +413,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name highlights a white brow; the Traditional name highlights a patterned breast and uses a different generic bird-label construction.",
+    "caveat_en": "The difference includes both the descriptive feature and the generic bird name."
   },
   {
     "case_number": 23,
@@ -388,7 +432,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name foregrounds size and a red belly; the Traditional name foregrounds the West Indies and retains the red-belly cue.",
+    "caveat_en": "Red belly is shared; the main choice is between size and geography."
   },
   {
     "case_number": 24,
@@ -405,7 +451,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name highlights a moustache-like feature; the Traditional name instead highlights a brown head.",
+    "caveat_en": "The generic bird labels are relatively close, but their distinguishing descriptors differ."
   },
   {
     "case_number": 25,
@@ -422,7 +470,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name uses a short island designation and includes a collar cue; the Traditional name uses the fuller Mentawai place form.",
+    "caveat_en": "Confirm that the shortened designation and Mentawai denote the same place in the cited name sources."
   },
   {
     "case_number": 26,
@@ -439,7 +489,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name retains both a red crown and short toes; the Traditional name mentions the short toes but not the red crown.",
+    "caveat_en": "This is a surface-level information contrast, not evidence of a deliberate omission by a translator."
   },
   {
     "case_number": 27,
@@ -456,7 +508,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name foregrounds a dark belly; the Traditional name foregrounds forest habitat. Both retain the double-collar cue.",
+    "caveat_en": "Treat 'forest' as wording within a name, not independent evidence of habitat use."
   },
   {
     "case_number": 28,
@@ -473,7 +527,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name highlights a dark green back. The Traditional primary name uses a surname-style label, while its aliases include Japan and dark green.",
+    "caveat_en": "Analyse primary names and aliases separately; one Traditional alias closely resembles the Simplified descriptor."
   },
   {
     "case_number": 29,
@@ -490,7 +546,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name uses a surname-style descriptor; the Traditional name foregrounds the Equator.",
+    "caveat_en": "The identity behind the Chinese surname-style element requires an external etymological source."
   },
   {
     "case_number": 30,
@@ -507,7 +565,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name uses Kenya, a wider geographic reference; the Traditional name uses Taita, a narrower regional or proper-name reference.",
+    "caveat_en": "Verify the referent of 'Taita' before making a definite claim about geographic scope."
   },
   {
     "case_number": 31,
@@ -524,7 +584,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name uses 'large' for the bird as a whole; the Traditional name specifies a large bill.",
+    "caveat_en": "The English word 'Large' does not necessarily designate a bill; the two Chinese names differ in specificity."
   },
   {
     "case_number": 32,
@@ -541,7 +603,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name uses a 'small' modifier and a sunflower-associated conventional image; the Traditional name foregrounds blue eyes and a crest.",
+    "caveat_en": "The traditional naming role of the sunflower term needs checking; avoid a literal biological interpretation."
   },
   {
     "case_number": 33,
@@ -558,7 +622,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name foregrounds Bolivia; the Traditional name uses a cloud-cover-associated label that may relate to Yungas geography or ecology.",
+    "caveat_en": "The asserted equivalence between that label and 'Yungas' requires a source check."
   },
   {
     "case_number": 34,
@@ -575,7 +641,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name describes a grey bill; the Traditional name describes a white bill and uses another generic bird term.",
+    "caveat_en": "The colour difference is not mere simplification or traditionalisation of Chinese script."
   },
   {
     "case_number": 35,
@@ -592,7 +660,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name foregrounds a mountain-related designation; the Traditional name retains that cue and adds shining wings.",
+    "caveat_en": "The Traditional name adds a descriptor rather than replacing all of the original information."
   },
   {
     "case_number": 36,
@@ -609,7 +679,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name highlights a black head; the Traditional name foregrounds highland environment.",
+    "caveat_en": "The Traditional text contains a character-substitution notation '(共鳥)' that needs separate encoding review."
   },
   {
     "case_number": 37,
@@ -626,7 +698,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name is a short black-bittern label; the Traditional main name adds a yellow-neck feature and includes the Simplified-equivalent label as an alias.",
+    "caveat_en": "The Traditional alias overlaps with the Simplified name; do not compare the bracketed full string as one undifferentiated label."
   },
   {
     "case_number": 38,
@@ -643,7 +717,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name foregrounds Java; the Traditional name highlights olive-green upperparts and grey colouring.",
+    "caveat_en": "Check whether the grey character is a colour descriptor or part of a conventional generic bird label."
   },
   {
     "case_number": 39,
@@ -660,7 +736,9 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name highlights social grouping and a weaver-bird label; the Traditional name uses a highly condensed conventional term.",
+    "caveat_en": "The Traditional term's etymology is unresolved; do not parse it into ecological features without evidence."
   },
   {
     "case_number": 40,
@@ -677,6 +755,8 @@
     "taxon_concept": "same",
     "sampling_method": "purposive_case_selection_not_random_or_representative",
     "semantic_review_status": "待学生复核",
-    "student_notes": ""
+    "student_notes": "",
+    "qualitative_analysis_en": "The Simplified name uses a surname-style modifier; the Traditional name foregrounds Mindanao as a place.",
+    "caveat_en": "Whether the surname-style label actually refers to a person needs external documentation."
   }
 ]

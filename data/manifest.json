@@ -1,13 +1,13 @@
 {
-  "bundle_version": "2026-12-03.1",
+  "bundle_version": "2026-12-03.2",
   "files": {
     "data/contrast_cases_40.csv": {
-      "sha256": "98349f6e7a58c70fcccd7d5af010b7410d405879cb5363a1b128515e3b808b4e",
-      "bytes": 16433
+      "sha256": "5c4d69f5cae8385232dd5d88639cb1dac00d08d8d2593d085dda1af90d15a4f4",
+      "bytes": 25609
     },
     "data/contrast_cases_40.json": {
-      "sha256": "949a7469a752f5b16e9239627e4db63fc48cb9045a0b6a2d79a75a4f5e25c833",
-      "bytes": 31407
+      "sha256": "5b10db8e949d97b95d3db43f74b1009e8ecf84194bd0fc8ffd1858557beeaf9a",
+      "bytes": 42675
     },
     "data/corpus.csv": {
       "sha256": "38f96ac5a713ff870b4fee065e729ef13a868fba560bdaa7d576479295886140",
