@@ -1,0 +1,40 @@
+{
+  "dataset_title": "English–Chinese Bird Naming Patterns: A Corpus-Based Comparison of Simplified and Traditional Chinese Names",
+  "release_date": "2026-12-03",
+  "record_count": 500,
+  "source_verified_count": 50,
+  "classification_reviewed_count": 500,
+  "qualitative_case_count": 40,
+  "category_counts": {
+    "COLOUR": 241,
+    "MORPHOLOGY": 39,
+    "GEOGRAPHY": 121,
+    "HABITAT_ECOLOGY": 44,
+    "OTHER": 55
+  },
+  "category_percentages": {
+    "COLOUR": 48.2,
+    "MORPHOLOGY": 7.8,
+    "GEOGRAPHY": 24.2,
+    "HABITAT_ECOLOGY": 8.8,
+    "OTHER": 11.0
+  },
+  "other_subtype_counts": {
+    "CULTURAL": 11,
+    "EPONYM": 33,
+    "GENERAL": 8,
+    "OPAQUE": 3
+  },
+  "case_theme_counts": {
+    "人名、专名与地名转换": 6,
+    "地理指称与粒度": 6,
+    "描述焦点与信息增减": 8,
+    "生态、行为与传统通名": 3,
+    "颜色与身体特征": 17
+  },
+  "alignment_status": "The 500-row semantic-alignment fields remain UNRESOLVED; 40 cases contain AI-assisted qualitative notes pending the recorded student semantic review.",
+  "corpus_source": "World Bird Species v2.3.1; AviList v2026 and IOC World Bird List v15.2 as documented in source field",
+  "source_commit": "unverified",
+  "qc_meaning": "human_checked=yes only for the 50 source-verification records; coding_reviewed=yes for all 500 category reviews",
+  "caution": "Category distributions describe English source-name descriptor coding, not prevalence of Simplified-vs-Traditional Chinese differences. The 40 cases are purposive and not statistically representative."
+}

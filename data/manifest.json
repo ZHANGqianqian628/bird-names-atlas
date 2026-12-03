@@ -1,0 +1,33 @@
+{
+  "bundle_version": "2026-12-03.1",
+  "files": {
+    "data/contrast_cases_40.csv": {
+      "sha256": "98349f6e7a58c70fcccd7d5af010b7410d405879cb5363a1b128515e3b808b4e",
+      "bytes": 16433
+    },
+    "data/contrast_cases_40.json": {
+      "sha256": "949a7469a752f5b16e9239627e4db63fc48cb9045a0b6a2d79a75a4f5e25c833",
+      "bytes": 31407
+    },
+    "data/corpus.csv": {
+      "sha256": "38f96ac5a713ff870b4fee065e729ef13a868fba560bdaa7d576479295886140",
+      "bytes": 304250
+    },
+    "data/corpus.json": {
+      "sha256": "a3a0b884ca0edfac192328d1a1487842001aa72d2379ab5c3a9e92ca5dba5ad3",
+      "bytes": 619313
+    },
+    "data/qc_50.csv": {
+      "sha256": "c5ed88d5b10adc71b41b6444f9b9449df3e9fe36043d53a8643a29f0ab88ad8c",
+      "bytes": 11820
+    },
+    "data/qc_50.json": {
+      "sha256": "3094a036bdd69448650fc3b209d4596ba6336b5ebb77197b36f9964a8e62e514",
+      "bytes": 31929
+    },
+    "data/summary.json": {
+      "sha256": "a7b7359c42564258c2499cd4550a058b0b987a0aa14ec19ca756edfdcc8ea7a8",
+      "bytes": 1570
+    }
+  }
+}
