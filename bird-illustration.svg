@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-labelledby="t d">
+<title id="t">Birds among botanical branches</title><desc id="d">Decorative vector illustration of two birds perched among leaves in an ornithological field-guide style.</desc>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#cbded8" stop-opacity=".85"/><stop offset="1" stop-color="#f4eee0" stop-opacity=".2"/></linearGradient>
+ <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5d8b83"/><stop offset="1" stop-color="#244f50"/></linearGradient>
+ <linearGradient id="breast" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e5d6ab"/><stop offset="1" stop-color="#bd9f70"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9abbb9"/><stop offset="1" stop-color="#466c7c"/></linearGradient>
+ <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="2" seed="12"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".055"/></feComponentTransfer></filter>
+</defs>
+<circle cx="420" cy="275" r="248" fill="url(#sky)" opacity=".65"/>
+<g stroke="#69836e" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".87">
+<path d="M73 563 C226 500 329 474 476 430 S694 378 797 320"/>
+<path d="M275 491 C236 421 218 392 178 361"/>
+<path d="M405 452 C418 396 443 347 483 318"/>
+<path d="M600 400 C631 358 663 331 714 308"/>
+<path d="M133 538 C117 495 106 472 78 445"/>
+<path d="M481 426 C527 456 575 469 620 461"/>
+</g>
+<g fill="#78967b" opacity=".74">
+<ellipse cx="170" cy="399" rx="17" ry="45" transform="rotate(-33 170 399)"/><ellipse cx="220" cy="437" rx="17" ry="42" transform="rotate(36 220 437)"/>
+<ellipse cx="457" cy="347" rx="15" ry="39" transform="rotate(35 457 347)"/><ellipse cx="482" cy="368" rx="15" ry="37" transform="rotate(-40 482 368)"/>
+<ellipse cx="660" cy="337" rx="16" ry="44" transform="rotate(46 660 337)"/><ellipse cx="709" cy="335" rx="15" ry="39" transform="rotate(-31 709 335)"/>
+<ellipse cx="557" cy="451" rx="13" ry="36" transform="rotate(45 557 451)"/><ellipse cx="588" cy="475" rx="12" ry="35" transform="rotate(-36 588 475)"/>
+<ellipse cx="112" cy="473" rx="15" ry="41" transform="rotate(-30 112 473)"/>
+</g>
+<g fill="#c8aa72" opacity=".72"><circle cx="185" cy="470" r="5"/><circle cx="197" cy="462" r="5"/><circle cx="208" cy="475" r="4"/><circle cx="620" cy="465" r="5"/><circle cx="633" cy="459" r="4"/></g>
+<!-- large bird: elongated tail, perched orientation toward left -->
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M430 398 Q474 428 530 540 Q499 528 454 469 L407 420Z" fill="#456978" stroke="#385e69" stroke-width="2"/>
+<path d="M448 411 Q486 450 554 534 Q508 506 447 453Z" fill="#7c9b9b"/>
+<path d="M357 401 Q339 420 340 447" fill="none" stroke="#777a63" stroke-width="4"/>
+<path d="M397 417 Q389 441 404 459" fill="none" stroke="#777a63" stroke-width="4"/>
+<path d="M340 446 l-16 5 M340 446 l8 12 M404 458 l17 -3 M404 458 l-6 14" stroke="#777a63" stroke-width="3"/>
+<path d="M274 303 C257 264 277 225 314 222 C337 221 359 237 369 258 C416 260 459 290 468 331 C478 387 449 416 397 428 C334 442 280 405 277 357 C276 334 277 319 274 303Z" fill="url(#breast)" stroke="#6c7770" stroke-width="3"/>
+<path d="M366 276 C405 280 445 300 456 330 C463 362 436 397 399 409 C375 407 352 389 352 356 C354 326 360 297 366 276Z" fill="url(#wing)" stroke="#355f61" stroke-width="2"/>
+<path d="M383 298 C409 311 429 332 438 354 M377 319 C402 337 414 355 420 377 M369 338 C388 359 393 375 396 390" stroke="#a1b8a7" stroke-width="2.4" fill="none" opacity=".85"/>
+<path d="M279 279 Q261 300 257 324 L226 309 Q248 299 266 280Z" fill="#b38b50" stroke="#856b43" stroke-width="2"/>
+<circle cx="299" cy="270" r="5.4" fill="#283b3c"/><circle cx="301" cy="268" r="1.4" fill="#fff"/>
+<path d="M269 237 Q298 216 328 239" stroke="#4b6763" stroke-width="8" fill="none"/>
+<path d="M286 232 Q280 217 284 206 M301 228 Q304 215 314 207" stroke="#4b6763" stroke-width="5"/>
+</g>
+<!-- small perching bird on upper right -->
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M612 340 L636 431 L607 398 L586 354Z" fill="#547f79"/>
+<path d="M548 302 C541 279 555 257 575 255 C593 252 609 262 613 283 C646 291 652 329 636 346 C618 367 578 363 557 339 C550 330 550 311 548 302Z" fill="#d6bc90" stroke="#54766d" stroke-width="2.5"/>
+<path d="M600 283 C620 294 640 316 636 336 Q618 354 587 339 Q576 315 600 283Z" fill="url(#blue)" stroke="#4b7378" stroke-width="2"/>
+<path d="M605 301 Q623 312 630 331 M596 312 Q608 330 618 341" fill="none" stroke="#b9d1ca" stroke-width="2"/>
+<path d="M546 286 L520 290 L543 303Z" fill="#b9935e" stroke="#8d704c" stroke-width="1.5"/>
+<circle cx="560" cy="282" r="4" fill="#243d3f"/><circle cx="562" cy="280.5" r="1" fill="white"/>
+<path d="M584 353 l-4 26 m-1 -1 l-13 6 m13 -6 l10 9 M604 355 l5 23 m0 0 l14 -1 m-14 1 l-8 10" stroke="#7d806c" stroke-width="3" fill="none"/>
+</g>
+<g fill="#fff" filter="url(#paper)"><rect width="800" height="640"/></g>
+</svg>
